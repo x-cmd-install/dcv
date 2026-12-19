@@ -14,15 +14,15 @@ x install dcv
 
 ## 代码洞察
 
-合计: **20,792** 行代码（覆盖前 5 种语言、共 **115** 个文件）。
+合计: **21,535** 行代码（覆盖前 5 种语言、共 **115** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 20,449 | 1,512 | 3,098 | 107 |
+| Go | 21,198 | 1,534 | 3,164 | 107 |
 | Sh | 154 | 28 | 31 | 4 |
 | Yaml | 116 | 13 | 14 | 2 |
 | Makefile | 63 | 10 | 14 | 1 |
-| Json | 6 | 0 | 0 | 1 |
+| Toml | 4 | 0 | 0 | 1 |
 
 ## 源代码
 
@@ -31,40 +31,40 @@ x install dcv
 
 ## 发布
 
-- **最新版本**: `v0.4.0` (2026-05-25)
-- **最近提交**: 2026-05-25
+- **最新版本**: `v0.4.1` (2026-12-19)
+- **最近提交**: 2026-12-19
 - **Release 含资产**: 7 个
 
 ## 流行度
 
-- **Star**: 258 · **Fork**: 4 · **开放 issue**: 48 · **贡献者**: 3
+- **Star**: 258 · **Fork**: 4 · **开放 issue**: 48 · **贡献者**: 4
 
 ## 累计统计
 
-- **发布数**: 12 · **已合并 PR**: 304 · **开放 PR**: 18 · **已关闭 issue**: 44 · **开放 issue**: 4 · **提交数**: 942
+- **发布数**: 13 · **已合并 PR**: 326 · **开放 PR**: 1 · **已关闭 issue**: 48 · **开放 issue**: 0 · **提交数**: 991
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-18 | 0 | 0 | 0 | 0 | 0 | 0 |
-| last60d | 2026-10-19 | 0 | 0 | 2 | 0 | 0 | 0 |
-| 90d | 2026-09-19 | 0 | 0 | 5 | 0 | 0 | 0 |
-| last180d | 2026-06-21 | 0 | 0 | 13 | 0 | 1 | 0 |
-| 360d | 2025-12-23 | 2 | 39 | 18 | 0 | 1 | 54 |
-| last720d | 2024-12-28 | 12 | 304 | 18 | 44 | 4 | 942 |
+| 30d | 2026-11-19 | 1 | 11 | 1 | 0 | 0 | 23 |
+| last60d | 2026-10-20 | 1 | 12 | 1 | 0 | 0 | 25 |
+| 90d | 2026-09-20 | 1 | 13 | 1 | 0 | 0 | 25 |
+| last180d | 2026-06-22 | 1 | 17 | 1 | 1 | 0 | 27 |
+| 360d | 2025-12-24 | 3 | 61 | 1 | 1 | 0 | 82 |
+| last720d | 2024-12-29 | 13 | 326 | 1 | 48 | 0 | 991 |
 
 ## Release 资产
 
 | 资产 | 大小 | 目标平台 |
 |------|-----:|----------|
-| [checksums.txt](https://github.com/tokuhirom/dcv/releases/download/v0.4.0/checksums.txt) | 538 B | `other` |
-| [dcv_darwin_amd64.tar.gz](https://github.com/tokuhirom/dcv/releases/download/v0.4.0/dcv_darwin_amd64.tar.gz) | 6.0 MiB | `native/darwin/x64` |
-| [dcv_darwin_arm64.tar.gz](https://github.com/tokuhirom/dcv/releases/download/v0.4.0/dcv_darwin_arm64.tar.gz) | 5.8 MiB | `native/darwin/arm64` |
-| [dcv_linux_amd64.tar.gz](https://github.com/tokuhirom/dcv/releases/download/v0.4.0/dcv_linux_amd64.tar.gz) | 6.0 MiB | `native/linux/x64` |
-| [dcv_linux_arm64.tar.gz](https://github.com/tokuhirom/dcv/releases/download/v0.4.0/dcv_linux_arm64.tar.gz) | 5.6 MiB | `native/linux/arm64` |
-| [dcv_linux_armv7.tar.gz](https://github.com/tokuhirom/dcv/releases/download/v0.4.0/dcv_linux_armv7.tar.gz) | 5.8 MiB | `native/linux/arm` |
-| [dcv_windows_amd64.tar.gz](https://github.com/tokuhirom/dcv/releases/download/v0.4.0/dcv_windows_amd64.tar.gz) | 6.1 MiB | `native/win/x64` |
+| [checksums.txt](https://github.com/tokuhirom/dcv/releases/download/v0.4.1/checksums.txt) | 538 B | `other` |
+| [dcv_darwin_amd64.tar.gz](https://github.com/tokuhirom/dcv/releases/download/v0.4.1/dcv_darwin_amd64.tar.gz) | 6.3 MiB | `native/darwin/x64` |
+| [dcv_darwin_arm64.tar.gz](https://github.com/tokuhirom/dcv/releases/download/v0.4.1/dcv_darwin_arm64.tar.gz) | 6.0 MiB | `native/darwin/arm64` |
+| [dcv_linux_amd64.tar.gz](https://github.com/tokuhirom/dcv/releases/download/v0.4.1/dcv_linux_amd64.tar.gz) | 6.2 MiB | `native/linux/x64` |
+| [dcv_linux_arm64.tar.gz](https://github.com/tokuhirom/dcv/releases/download/v0.4.1/dcv_linux_arm64.tar.gz) | 5.8 MiB | `native/linux/arm64` |
+| [dcv_linux_armv7.tar.gz](https://github.com/tokuhirom/dcv/releases/download/v0.4.1/dcv_linux_armv7.tar.gz) | 6.1 MiB | `native/linux/arm` |
+| [dcv_windows_amd64.tar.gz](https://github.com/tokuhirom/dcv/releases/download/v0.4.1/dcv_windows_amd64.tar.gz) | 6.3 MiB | `native/win/x64` |
 
 ## 改进这些数据
 
@@ -75,4 +75,4 @@ dcv 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索�
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261218.yml` · 2026-12-18T05:45:29Z._
+_数据快照: `data/card/261219.yml` · 2026-12-19T06:14:40Z._
