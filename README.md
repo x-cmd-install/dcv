@@ -37,22 +37,22 @@ Total: **21,535** lines of code across **115** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 258 · **Forks**: 4 · **Open issues**: 48 · **Contributors**: 4
+- **Stars**: 258 · **Forks**: 4 · **Open issues**: 49 · **Contributors**: 4
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 326 · **Open PRs**: 1 · **Closed issues**: 48 · **Open issues**: 0 · **Commits**: 991
+- **Releases**: 13 · **Merged PRs**: 327 · **Open PRs**: 1 · **Closed issues**: 49 · **Open issues**: 0 · **Commits**: 993
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 1 | 11 | 1 | 0 | 0 | 23 |
-| last60d | 2026-10-20 | 1 | 12 | 1 | 0 | 0 | 25 |
-| 90d | 2026-09-20 | 1 | 13 | 1 | 0 | 0 | 25 |
-| last180d | 2026-06-22 | 1 | 17 | 1 | 1 | 0 | 27 |
-| 360d | 2025-12-24 | 3 | 61 | 1 | 1 | 0 | 82 |
-| last720d | 2024-12-29 | 13 | 326 | 1 | 48 | 0 | 991 |
+| 30d | 2026-11-20 | 1 | 12 | 1 | 1 | 0 | 24 |
+| last60d | 2026-10-21 | 1 | 13 | 1 | 1 | 0 | 26 |
+| 90d | 2026-09-21 | 1 | 14 | 1 | 1 | 0 | 26 |
+| last180d | 2026-06-23 | 1 | 17 | 1 | 2 | 0 | 27 |
+| 360d | 2025-12-25 | 3 | 62 | 1 | 2 | 0 | 83 |
+| last720d | 2024-12-30 | 13 | 327 | 1 | 49 | 0 | 993 |
 
 ## Release assets
 
@@ -75,4 +75,4 @@ Install metadata for dcv lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T06:14:40Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T05:32:07Z._
